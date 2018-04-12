@@ -1,1 +1,0 @@
-![](http://nuget.bitdao.cn/icon.png)
